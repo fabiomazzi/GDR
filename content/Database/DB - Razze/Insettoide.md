@@ -18,7 +18,7 @@ Linguaggi: "[[06 Scheda personaggio#🗣️ Linguaggi|Animale, Comune]]"
 - Una volta per [[02 Incontri e riposare#Riposare|riposo]], quando colpisci con la tua coda, puoi applicare l’effetto di un [[16 Composti e veleni|veleno]], ci si difende con una prova di [[Vigore]] contrapposta al tuo [[06 Scheda personaggio#💯 Livello|livello]].
 ## FASMIDE
 ### Livello 1️
-- Puoi usare un [[02 Incontri e riposare#Movimento|movimento]] per avere un +1 cumulativo a [[Furtività]] fino al tuo prossimo movimento (volontario o non); il bonus massimo è pari al tuo livello.
+- Puoi usare un [[02 Incontri e riposare#Movimento|movimento]] per avere 1d6 aggiuntivo a [[Furtività]], se ti muovi (volontariamente o no) perdi questo bonus.
 ### Livello 3️
 - Le tue [[11 Condizioni e lesioni#Lesioni|lesioni]] si abbassano automaticamente di un grado quando riposi, anche quelle critiche.
 ## FORMICA

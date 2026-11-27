@@ -18,5 +18,6 @@ Schivare:
 T: true
 Gittata:
 L: false
+Da monaco: false
 ---
-
+È identico agli altri pugnali, è una voce diversa per comodità di lettura.

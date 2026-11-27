@@ -2,6 +2,8 @@
 properties:
   file.name:
     displayName: Nome
+  note.Da monaco:
+    displayName: M
 views:
   - type: table
     name: Armi
@@ -12,6 +14,7 @@ views:
     order:
       - file.name
       - Danno
+      - Capacità Speciali
       - VIG req
       - DES req
       - Difesa
@@ -22,11 +25,11 @@ views:
       - T
       - P
       - C
+      - Da monaco
       - Gittata
-      - Capacità Speciali
       - Note
     sort:
-      - property: Danno
+      - property: file.name
         direction: ASC
     columnSize:
       file.name: 172
@@ -90,6 +93,8 @@ Abilità richiesta per essere equipaggiato. I requisiti si sommano.
 Se per esempio voglio equipaggiare un’armatura media (VIG 2), uno scudo grande (VIG 2) e un bastone (VIG 1 + DES 1) devo almeno 5 in Vigore e 1 in Destrezza.
 ### (L) Da lancio
 Deve essere lanciata.
+### (M) Monaco
+Indica le armi da [[Monaco]]. 
 ### Naturale
 È un'arma che fa parte del tuo corpo, come le mani, una coda, il morso, etc.
 ### Tipo di danno

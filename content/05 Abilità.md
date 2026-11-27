@@ -24,6 +24,7 @@ Per fare una prova di abilità tira 2d6 e aggiungi il bonus che hai in quell’a
 Confronta il risultato con:
 - una Difficoltà (DIF) decisa dal Master → se il risultato è uguale o superiore, hai superato la prova.
 - una prova contrapposta da parte di un altro personaggio → entrambi fanno una prova di abilità e chi ottiene il risultato più alto vince. In caso di pareggio si ritira.  
+*Se una capacità aggiunge dei dadi al tiro, va usata prima di lanciare i dadi. Poi scegli due dadi tra tutti quelli lanciati.*
 
 *Esempi:*
 *accorgersi di una trappola → Percezione contro la DIF della trappola*

@@ -4,7 +4,7 @@ Magico: false
 2h: false
 A: false
 Armatura:
-Capacità Speciali:
+Capacità Speciali: Aggiungi 1d6 quando provi a parare
 C: true
 DES req: 1
 Danno: 1d6
@@ -18,5 +18,6 @@ Schivare:
 T: false
 Gittata:
 L: false
+Da monaco: true
 ---
 

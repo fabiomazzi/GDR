@@ -4,7 +4,7 @@ Magico: false
 2h: false
 A: false
 Armatura:
-Capacità Speciali:
+Capacità Speciali: Minacci e puoi attaccare uno spazio in più
 C: false
 DES req: 4
 Danno: 1d8/1d10
@@ -18,4 +18,5 @@ Schivare:
 T: false
 Gittata:
 L: false
+Da monaco: false
 ---

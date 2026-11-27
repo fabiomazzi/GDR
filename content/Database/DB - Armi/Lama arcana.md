@@ -18,5 +18,6 @@ Schivare:
 T: false
 MAG req: "5"
 Gittata:
+Da monaco: false
 ---
 

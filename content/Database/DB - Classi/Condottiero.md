@@ -49,8 +49,8 @@ Come [[02 Incontri e riposare#Il tuo turno|azione]] puoi spendere 1 Punto Ispira
 - fai eseguire un [[04 Azioni e reazioni#⚔️ Attaccare|attacco rapido]]
 - fai ripristinare una [[04 Azioni e reazioni#Reazioni|reazione]]
 - fai ripristinare un uso o una carica di una capacità di classe come Incanalare, Condotto Spirituale, Arsenale Vivente, etc.
-- aggiungi 1d6 al prossimo tiro per difendersi
-- aggiungi 1d6 al prossimo tiro per attaccare
+- aggiungi 1d6 al tiro per difendersi
+- aggiungi 1d6 al tiro per colpire
 - inverti la posizione di due alleati adiacenti fra di loro, è un normale movimento (se sono [[11 Condizioni e lesioni#🦶 Intrappolato|intrappolati]], [[11 Condizioni e lesioni#🗿 Pietrificato|pietrificati]], [[11 Condizioni e lesioni#🪢 Immobilizzato|immobilizzati]], etc. non possono farlo)
 - cura un qualunque numero di bersagli per un totale di 1d4 per livello, suddivisi come preferisci
 ## Nemico designato

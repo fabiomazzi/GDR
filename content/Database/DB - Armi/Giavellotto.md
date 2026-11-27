@@ -14,4 +14,5 @@ Capacità Speciali: Puoi usarla non da lancio.
 Note: Aggiungi VIG al danno invece che DES
 Gittata: 10m
 L: true
+Da monaco: false
 ---

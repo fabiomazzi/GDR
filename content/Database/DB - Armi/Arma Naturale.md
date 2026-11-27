@@ -4,7 +4,7 @@ Magico: false
 2h: false
 A: true
 Armatura:
-Capacità Speciali:
+Capacità Speciali: Quando colpisci puoi fare una prova di lottare gratuitamente
 C: true
 DES req:
 Danno: "1"
@@ -18,5 +18,6 @@ Schivare:
 T: false
 Gittata:
 L: false
+Da monaco: false
 ---
 

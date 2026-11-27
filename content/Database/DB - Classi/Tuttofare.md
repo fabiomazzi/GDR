@@ -19,5 +19,5 @@ Descrizione: "[temporanea] skill monkey. Sa fare tutto discretamente bene, anche
 ### Livello 2
 - Hai il talento [[Dilettante]], dopo un [[02 Incontri e riposare#Riposare|riposo]] puoi cambiare la scelta.
 ### Livello 3
-- Una volta per [[02 Incontri e riposare#Riposare|riposo]] puoi considerare il risultato di un dado come se fosse un 8.
+- Una volta per [[02 Incontri e riposare#Riposare|riposo]] puoi considerare il risultato di un dado come se fosse un 6.
 ### Livello 4

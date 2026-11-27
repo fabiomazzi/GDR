@@ -28,6 +28,7 @@ Determina chi agisce per primo all'inizio di un incontro e in altre situazione i
 È 2d6 + [[Perspicacia]] + [[Destrezza]].
 ### Minacciare
 Minacci tutti i nemici che puoi attaccare con l'arma che hai impugnato.
+Se è un'arma dalla distanza, minacci solo entro la sua gittata.
 ### Reazione
 Ogni azione come attaccare, lanciare un incantesimo, usare un oggetto, intimidire, etc. provoca una reazione. Chi fra le sue capacità ha una reazione con i requisiti soddisfatti e ha una reazione disponibile, può compierla.
 *Esempio: un nemico a 6m da me attacca.*

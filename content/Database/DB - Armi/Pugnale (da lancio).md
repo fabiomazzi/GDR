@@ -18,5 +18,6 @@ Schivare:
 T: false
 Gittata: 6m
 L: true
+Da monaco: false
 ---
-È identico al [[Pugnale (vig)]], è una voce diversa per comodità di lettura.
+È identico agli altri pugnali, è una voce diversa per comodità di lettura.

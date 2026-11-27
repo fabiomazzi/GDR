@@ -8,6 +8,7 @@ Descrizione: "[temporanea] ha tanti attacchi, Volontà potenzia il danno, le dif
 ### Livello 1
 - **Reazione**: *<minacci l’attaccante con un’arma comoda>* puoi fare un [[04 Azioni e reazioni#⚔️ Attaccare|attacco rapido]] con quell’arma.
 - Ogni estremità del tuo corpo è considerata un’arma [[14 Armi#Naturale|naturale]] [[14 Armi#Tipo di danno|affilata]], [[14 Armi#Tipo di danno|contundente]] e [[14 Armi#Tipo di danno|perforante]] che fa 1d4 danni, sei sempre considerato avere un’arma [[14 Armi#Naturale|naturale]] [[04 Azioni e reazioni#⚔️ Attaccare|secondaria]] impugnata e puoi [[06 Scheda personaggio#🛡️ Difese|parare]] con le tue armi naturali.
+- Sai usare le capacità speciali delle armi da monaco.
 - Hai un bonus a [[06 Scheda personaggio#🛡️ Difese|schivare]] pari a metà della tua [[Volontà]].
 - Guadagni [[06 Scheda personaggio#🦺 Armatura|armatura]] e un bonus contro [[16 Composti e veleni|veleni]] e malattie pari alla tua [[Volontà]].
 - Se usi un’[[15 Armature e scudi|armatura]], un’[[14 Armi|arma]] o uno [[15 Armature e scudi|scudo]] non da monaco, perdi tutti i bonus dati dalla classe Monaco.
